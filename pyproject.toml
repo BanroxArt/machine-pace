@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "machine-pace"
+version = "0.1.0"
+description = "Hunt web, API, identity and cloud logs for the machine-paced intrusion behaviours in FBI PSA I-120526-PSA (December 2026): failed requests rewritten within a second, sequential lookups, duplicate sub-agent requests, numbered accounts created seconds apart, sub-second storage probes, deployment dry-runs, LLM gateway egress and freshly validated credentials. Engineering checklist, not legal advice. Tested on synthetic data only."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Art Akopian", email = "opensource@banrox.com" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["threat-hunting", "incident-response", "agentic-ai", "detection-engineering", "credential-stuffing", "api-security", "fraud-prevention", "fintech"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "mypy>=1.10", "hypothesis>=6.100"]
+
+[project.urls]
+Homepage = "https://banrox.com"
+Source = "https://github.com/BanroxArt/machine-pace"
+
+[project.scripts]
+mpace = "machinepace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+machinepace = ["py.typed", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src"]
+strict = true
+warn_unreachable = true

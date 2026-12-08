@@ -1,0 +1,10 @@
+# Which of the PSA's recommendations are in place. Missing ids count as false.
+[controls]
+internet-asset-inventory = true
+admin-interfaces-restricted = true
+no-basic-auth-deploy = true
+high-impact-api-guardrails = true
+sequential-lookup-alert = false
+volume-baseline-alert = false
+short-lived-machine-credentials = false
+evidence-preservation = true

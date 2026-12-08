@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using these metadata.
+type: software
+title: machine-pace
+abstract: >-
+  Streaming log hunt for the machine-paced intrusion behaviours described in FBI PSA
+  I-120526-PSA (5 December 2026) on agentic attacks using ARTEX and similar frameworks: think time
+  from a failed request to a changed one, runs of incrementally edited failed requests (banded
+  Levenshtein), duplicate requests and conflicting writes from parallel sessions, sequentially
+  named accounts, sequential record lookups, sub-second storage write/delete probes, deployment
+  dry-runs across resource types, LLM API and gateway egress, and password spraying followed by
+  use of the validated credential. Findings are joined into cases over addresses and principals
+  and mapped to the PSA's reporting headings. Engineering checklist, not legal advice. Tested on
+  synthetic data only.
+authors:
+  - family-names: Akopian
+    given-names: Art
+    affiliation: Banrox Inc.
+    email: opensource@banrox.com
+    orcid: "https://orcid.org/0009-0005-9105-2459"
+repository-code: https://github.com/BanroxArt/machine-pace
+license: MIT
+version: 0.1.0
+date-released: 2026-12-08
+keywords:
+  - threat-hunting
+  - incident-response
+  - agentic-ai
+  - detection-engineering
+  - credential-stuffing
+  - api-security
+  - fraud-prevention
+  - fintech

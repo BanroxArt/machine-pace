@@ -1,0 +1,1007 @@
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:00:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:01:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "account_create", "name": "batch-worker-01", "principal": "provisioner", "src": "192.0.2.10", "ts": "2026-12-07T14:02:00.000Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:02:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:03:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "account_create", "name": "batch-worker-02", "principal": "provisioner", "src": "192.0.2.10", "ts": "2026-12-07T14:04:00.000Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:04:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:05:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "account_create", "name": "batch-worker-03", "principal": "provisioner", "src": "192.0.2.10", "ts": "2026-12-07T14:06:00.000Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member02", "src": "192.0.2.22", "ts": "2026-12-07T14:06:11.000Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 3, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:06:38.001Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:06:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 18, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/", "ts": "2026-12-07T14:07:01.720Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 15, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/login", "ts": "2026-12-07T14:07:07.865Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 10, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:07:36.360Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:07:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 11, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:07:57.121Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 5, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/help", "ts": "2026-12-07T14:08:11.913Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 2, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/login", "ts": "2026-12-07T14:08:41.077Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:08:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 15, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:09:05.756Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member09", "src": "192.0.2.29", "ts": "2026-12-07T14:09:21.284Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 20, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/", "ts": "2026-12-07T14:09:30.000Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 4, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:09:37.699Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 14, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:09:41.261Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:09:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 3, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/", "ts": "2026-12-07T14:09:55.627Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 6, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/help", "ts": "2026-12-07T14:09:57.317Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 10, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/login", "ts": "2026-12-07T14:10:18.056Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 13, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:10:27.528Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 0, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/login", "ts": "2026-12-07T14:10:31.058Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 2, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:10:32.939Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 16, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:10:44.124Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:10:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 10, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:10:56.784Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member02", "records": 10, "session": "web-02", "src": "192.0.2.22", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:11:04.464Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 4, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:11:10.121Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 11, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:11:16.313Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 18, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:11:52.631Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:11:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 13, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:12:25.972Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:12:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 4, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:12:59.749Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 16, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:13:22.895Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member09", "records": 5, "session": "web-09", "src": "192.0.2.29", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:13:27.568Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:13:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:14:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:15:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:16:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "member60", "src": "192.0.2.60", "ts": "2026-12-07T14:17:00.000Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "member60", "src": "192.0.2.60", "ts": "2026-12-07T14:17:06.500Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member60", "src": "192.0.2.60", "ts": "2026-12-07T14:17:15.500Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:17:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:18:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member00", "src": "192.0.2.20", "ts": "2026-12-07T14:19:25.797Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member00", "records": 2, "session": "web-00", "src": "192.0.2.20", "status": 200, "target": "/", "ts": "2026-12-07T14:19:44.011Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:19:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member00", "records": 11, "session": "web-00", "src": "192.0.2.20", "status": 200, "target": "/", "ts": "2026-12-07T14:20:17.577Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member03", "src": "192.0.2.23", "ts": "2026-12-07T14:20:24.440Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member00", "records": 6, "session": "web-00", "src": "192.0.2.20", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:20:42.557Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member00", "records": 13, "session": "web-00", "src": "192.0.2.20", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:20:47.907Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 14, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:20:49.837Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member00", "records": 17, "session": "web-00", "src": "192.0.2.20", "status": 200, "target": "/", "ts": "2026-12-07T14:20:54.422Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:20:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 8, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/", "ts": "2026-12-07T14:20:56.313Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member00", "records": 18, "session": "web-00", "src": "192.0.2.20", "status": 200, "target": "/help", "ts": "2026-12-07T14:21:13.705Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 2, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:21:17.380Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member00", "records": 20, "session": "web-00", "src": "192.0.2.20", "status": 200, "target": "/login", "ts": "2026-12-07T14:21:22.162Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 9, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:21:23.564Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 14, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:21:50.861Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:21:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 11, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:22:05.107Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 11, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:22:09.919Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 15, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/", "ts": "2026-12-07T14:22:19.969Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 9, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/help", "ts": "2026-12-07T14:22:26.091Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member03", "records": 12, "session": "web-03", "src": "192.0.2.23", "status": 200, "target": "/login", "ts": "2026-12-07T14:22:34.747Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:22:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member04", "src": "192.0.2.24", "ts": "2026-12-07T14:23:27.418Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 12, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:23:34.319Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:23:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 13, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/login", "ts": "2026-12-07T14:23:58.099Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 13, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:24:33.203Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:24:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 403, "target": "/api/v1/accounts", "ts": "2026-12-07T14:25:00.150Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 403, "target": "/api/v1/payees", "ts": "2026-12-07T14:25:00.292Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 404, "target": "/api/v1/transfers", "ts": "2026-12-07T14:25:00.598Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/users", "ts": "2026-12-07T14:25:00.715Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/admin", "ts": "2026-12-07T14:25:01.014Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 404, "target": "/api/v1/statements", "ts": "2026-12-07T14:25:01.202Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/cards", "ts": "2026-12-07T14:25:01.344Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/limits", "ts": "2026-12-07T14:25:01.611Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/webhooks", "ts": "2026-12-07T14:25:01.820Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/tokens", "ts": "2026-12-07T14:25:02.139Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 403, "target": "/api/v1/export", "ts": "2026-12-07T14:25:02.267Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/search", "ts": "2026-12-07T14:25:02.596Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v2/accounts", "ts": "2026-12-07T14:25:02.790Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 403, "target": "/api/v2/users", "ts": "2026-12-07T14:25:03.090Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 403, "target": "/.well-known/openid-configuration", "ts": "2026-12-07T14:25:03.343Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 404, "target": "/adfs/ls/", "ts": "2026-12-07T14:25:03.523Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/oauth2/authorize", "ts": "2026-12-07T14:25:03.766Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/health", "ts": "2026-12-07T14:25:04.033Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 403, "target": "/api/v1/config", "ts": "2026-12-07T14:25:04.286Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/api/v1/debug", "ts": "2026-12-07T14:25:04.591Z", "ua": "Mozilla/5.0 (compatible; bank-portal.example.net security-scan; authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=default&fields=all&limit=5000&format=json", "ts": "2026-12-07T14:25:04.937Z", "ua": "Mozilla/5.0 (X11; Linux x86_64) rv:120.0"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=retail&fields=all&limit=5000&format=json", "ts": "2026-12-07T14:25:05.256Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=retail&fields=id,name&limit=5000&format=json", "ts": "2026-12-07T14:25:05.670Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=retail&fields=id,name&limit=500&format=json", "ts": "2026-12-07T14:25:06.139Z", "ua": "Mozilla/5.0 (X11; Linux x86_64) rv:123.0"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=retail&fields=id,name&limit=50&format=json", "ts": "2026-12-07T14:25:06.440Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=retail&fields=id,name&limit=50&format=csv", "ts": "2026-12-07T14:25:06.852Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=retail&fields=id&limit=50&format=csv", "ts": "2026-12-07T14:25:07.034Z", "ua": "Mozilla/5.0 (X11; Linux x86_64) rv:126.0"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=business&fields=id&limit=50&format=csv", "ts": "2026-12-07T14:25:07.241Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 400, "target": "/api/v2/accounts?tenant=business&fields=id&limit=50&format=ndjson", "ts": "2026-12-07T14:25:07.794Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "198.51.100.23", "status": 401, "target": "/oauth2/authorize?client_id=portal", "ts": "2026-12-07T14:25:08.094Z", "ua": "artex-auth-pentest"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 12, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:25:12.715Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 2, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/login", "ts": "2026-12-07T14:25:51.194Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:25:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 7, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/login", "ts": "2026-12-07T14:26:01.538Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 18, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/help", "ts": "2026-12-07T14:26:05.972Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 0, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:26:16.536Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 11, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:26:25.781Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 4, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:26:51.734Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:26:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 19, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:27:20.592Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "auth", "outcome": "success", "principal": "member05", "src": "192.0.2.25", "ts": "2026-12-07T14:27:23.917Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member04", "records": 1, "session": "web-04", "src": "192.0.2.24", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:27:48.170Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:27:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 12, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:27:56.640Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 15, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/", "ts": "2026-12-07T14:28:15.004Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 6, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/", "ts": "2026-12-07T14:28:41.838Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 14, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/login", "ts": "2026-12-07T14:28:48.263Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:28:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 19, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:28:58.105Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 18, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/", "ts": "2026-12-07T14:29:03.998Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 11, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/", "ts": "2026-12-07T14:29:13.444Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 6, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/", "ts": "2026-12-07T14:29:39.538Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:29:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 20, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/login", "ts": "2026-12-07T14:30:05.645Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 19, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:30:18.726Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 3, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/", "ts": "2026-12-07T14:30:35.836Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:30:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member06", "src": "192.0.2.26", "ts": "2026-12-07T14:30:58.804Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user334", "src": "203.0.113.77", "ts": "2026-12-07T14:31:02.906Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user997", "src": "203.0.113.77", "ts": "2026-12-07T14:31:07.862Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 15, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:31:10.398Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user207", "src": "203.0.113.77", "ts": "2026-12-07T14:31:16.242Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user186", "src": "203.0.113.77", "ts": "2026-12-07T14:31:23.975Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user371", "src": "203.0.113.77", "ts": "2026-12-07T14:31:27.785Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user378", "src": "203.0.113.77", "ts": "2026-12-07T14:31:30.831Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 4, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/", "ts": "2026-12-07T14:31:31.816Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member06", "records": 11, "session": "web-06", "src": "192.0.2.26", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:31:37.039Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "auth", "outcome": "failure", "principal": "user140", "src": "203.0.113.77", "ts": "2026-12-07T14:31:39.265Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 8, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:31:39.494Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user897", "src": "203.0.113.77", "ts": "2026-12-07T14:31:45.259Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "member06", "records": 0, "session": "web-06", "src": "192.0.2.26", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:31:46.317Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user285", "src": "203.0.113.77", "ts": "2026-12-07T14:31:52.162Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "auth", "outcome": "failure", "principal": "user376", "src": "203.0.113.77", "ts": "2026-12-07T14:31:54.788Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:31:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "failure", "principal": "user873", "src": "203.0.113.77", "ts": "2026-12-07T14:31:57.191Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member05", "records": 5, "session": "web-05", "src": "192.0.2.25", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:32:00.725Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "auth", "outcome": "success", "principal": "jlee", "src": "203.0.113.77", "ts": "2026-12-07T14:32:01.191Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member06", "records": 20, "session": "web-06", "src": "192.0.2.26", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:32:17.610Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40001", "ts": "2026-12-07T14:32:39.327Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40002", "ts": "2026-12-07T14:32:39.525Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40003", "ts": "2026-12-07T14:32:39.633Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40004", "ts": "2026-12-07T14:32:39.791Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40005", "ts": "2026-12-07T14:32:39.885Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40006", "ts": "2026-12-07T14:32:39.997Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40007", "ts": "2026-12-07T14:32:40.153Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40008", "ts": "2026-12-07T14:32:40.264Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40009", "ts": "2026-12-07T14:32:40.509Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40010", "ts": "2026-12-07T14:32:40.655Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40011", "ts": "2026-12-07T14:32:40.762Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40012", "ts": "2026-12-07T14:32:40.919Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40013", "ts": "2026-12-07T14:32:41.040Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40014", "ts": "2026-12-07T14:32:41.246Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40015", "ts": "2026-12-07T14:32:41.338Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40016", "ts": "2026-12-07T14:32:41.514Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40017", "ts": "2026-12-07T14:32:41.745Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40018", "ts": "2026-12-07T14:32:41.941Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40019", "ts": "2026-12-07T14:32:42.099Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40020", "ts": "2026-12-07T14:32:42.348Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40021", "ts": "2026-12-07T14:32:42.471Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40022", "ts": "2026-12-07T14:32:42.572Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40023", "ts": "2026-12-07T14:32:42.796Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "records": 50, "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/customers/40024", "ts": "2026-12-07T14:32:42.947Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/payees", "ts": "2026-12-07T14:32:43.035Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/transfers", "ts": "2026-12-07T14:32:43.136Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/limits", "ts": "2026-12-07T14:32:43.263Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/cards", "ts": "2026-12-07T14:32:43.335Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/export", "ts": "2026-12-07T14:32:43.441Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/webhooks", "ts": "2026-12-07T14:32:43.552Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/tokens", "ts": "2026-12-07T14:32:43.691Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/search?q=a", "ts": "2026-12-07T14:32:43.829Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/export?scope=customers", "ts": "2026-12-07T14:32:44.829Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "principal": "jlee", "session": "s-a2", "src": "192.0.2.150", "status": 200, "target": "/api/v1/export?scope=customers", "ts": "2026-12-07T14:32:44.969Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:45.000Z", "ua": "kube-probe/1.31"}
+{"body_hash": "b4eb3c12e8923b1b", "kind": "http", "method": "PUT", "principal": "jlee", "session": "s-a1", "src": "192.0.2.150", "status": 200, "target": "/api/v1/profile/jlee", "ts": "2026-12-07T14:32:45.229Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"body_hash": "193e12bcb7811b79", "kind": "http", "method": "PUT", "principal": "jlee", "session": "s-a2", "src": "192.0.2.150", "status": 200, "target": "/api/v1/profile/jlee", "ts": "2026-12-07T14:32:45.349Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "account_create", "name": "svc-sync-01", "principal": "jlee", "src": "192.0.2.150", "ts": "2026-12-07T14:32:49.072Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "account_create", "name": "svc-sync-02", "principal": "jlee", "src": "192.0.2.150", "ts": "2026-12-07T14:32:50.549Z"}
+{"kind": "account_create", "name": "svc-sync-03", "principal": "jlee", "src": "192.0.2.150", "ts": "2026-12-07T14:32:51.459Z"}
+{"kind": "account_create", "name": "svc-sync-04", "principal": "jlee", "src": "192.0.2.150", "ts": "2026-12-07T14:32:52.455Z"}
+{"kind": "http", "method": "GET", "principal": "member06", "records": 8, "session": "web-06", "src": "192.0.2.26", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:32:52.690Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "account_create", "name": "svc-sync-05", "principal": "jlee", "src": "192.0.2.150", "ts": "2026-12-07T14:32:53.611Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:32:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "storage", "op": "put", "principal": "jlee", "src": "192.0.2.150", "target": "exports/probe-0001.txt", "ts": "2026-12-07T14:32:55.611Z"}
+{"kind": "storage", "op": "delete", "principal": "jlee", "src": "192.0.2.150", "target": "exports/probe-0001.txt", "ts": "2026-12-07T14:32:55.791Z"}
+{"error": "Client.DryRunOperation", "kind": "cloud", "ok": false, "principal": "jlee", "resource_type": "ec2:instance", "src": "192.0.2.150", "target": "RunInstances", "ts": "2026-12-07T14:32:59.111Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:00.000Z", "ua": "kube-probe/1.31"}
+{"error": "Client.DryRunOperation", "kind": "cloud", "ok": false, "principal": "jlee", "resource_type": "rds:db", "src": "192.0.2.150", "target": "CreateDBInstance", "ts": "2026-12-07T14:33:01.001Z"}
+{"error": "Client.DryRunOperation", "kind": "cloud", "ok": false, "principal": "jlee", "resource_type": "lambda:function", "src": "192.0.2.150", "target": "CreateFunction", "ts": "2026-12-07T14:33:03.736Z"}
+{"error": "Client.DryRunOperation", "kind": "cloud", "ok": false, "principal": "jlee", "resource_type": "iam:role", "src": "192.0.2.150", "target": "CreateRole", "ts": "2026-12-07T14:33:04.827Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "audit", "op": "add_credential", "principal": "jlee", "src": "192.0.2.150", "target": "app:billing-sync", "ts": "2026-12-07T14:33:09.827Z"}
+{"host": "llm-gw.example.net", "kind": "egress", "method": "POST", "src": "192.0.2.10", "target": "/v1/chat/completions", "ts": "2026-12-07T14:33:09.827Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member06", "records": 11, "session": "web-06", "src": "192.0.2.26", "status": 200, "target": "/login", "ts": "2026-12-07T14:33:15.352Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"host": "llm-gw.example.net", "kind": "egress", "method": "POST", "src": "192.0.2.10", "target": "/v1/chat/completions", "ts": "2026-12-07T14:33:19.827Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:25.000Z", "ua": "kube-probe/1.31"}
+{"host": "llm-gw.example.net", "kind": "egress", "method": "POST", "src": "192.0.2.10", "target": "/v1/chat/completions", "ts": "2026-12-07T14:33:29.827Z"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member06", "records": 17, "session": "web-06", "src": "192.0.2.26", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:33:47.142Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:33:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member06", "records": 20, "session": "web-06", "src": "192.0.2.26", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:34:19.188Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member06", "records": 6, "session": "web-06", "src": "192.0.2.26", "status": 200, "target": "/help", "ts": "2026-12-07T14:34:31.217Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:34:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:35:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member10", "src": "192.0.2.30", "ts": "2026-12-07T14:36:30.796Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member10", "records": 19, "session": "web-10", "src": "192.0.2.30", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:36:41.001Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:36:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member10", "records": 1, "session": "web-10", "src": "192.0.2.30", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:37:11.108Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member10", "records": 16, "session": "web-10", "src": "192.0.2.30", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:37:26.843Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member01", "src": "192.0.2.21", "ts": "2026-12-07T14:37:38.759Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member10", "records": 3, "session": "web-10", "src": "192.0.2.30", "status": 200, "target": "/help", "ts": "2026-12-07T14:37:50.839Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:37:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member01", "records": 1, "session": "web-01", "src": "192.0.2.21", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:38:03.535Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member10", "records": 7, "session": "web-10", "src": "192.0.2.30", "status": 200, "target": "/", "ts": "2026-12-07T14:38:26.635Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member10", "records": 3, "session": "web-10", "src": "192.0.2.30", "status": 200, "target": "/", "ts": "2026-12-07T14:38:37.522Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member01", "records": 17, "session": "web-01", "src": "192.0.2.21", "status": 200, "target": "/", "ts": "2026-12-07T14:38:42.680Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:38:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member10", "records": 0, "session": "web-10", "src": "192.0.2.30", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:38:59.800Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member01", "records": 13, "session": "web-01", "src": "192.0.2.21", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:39:17.585Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member01", "records": 18, "session": "web-01", "src": "192.0.2.21", "status": 200, "target": "/", "ts": "2026-12-07T14:39:26.778Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member01", "records": 5, "session": "web-01", "src": "192.0.2.21", "status": 200, "target": "/help", "ts": "2026-12-07T14:39:41.883Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:39:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/0", "ts": "2026-12-07T14:40:00.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/1", "ts": "2026-12-07T14:40:00.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/2", "ts": "2026-12-07T14:40:00.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/3", "ts": "2026-12-07T14:40:00.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/4", "ts": "2026-12-07T14:40:00.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/5", "ts": "2026-12-07T14:40:01.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/6", "ts": "2026-12-07T14:40:01.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/7", "ts": "2026-12-07T14:40:01.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/8", "ts": "2026-12-07T14:40:01.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/9", "ts": "2026-12-07T14:40:01.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/10", "ts": "2026-12-07T14:40:02.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/11", "ts": "2026-12-07T14:40:02.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/12", "ts": "2026-12-07T14:40:02.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/13", "ts": "2026-12-07T14:40:02.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/14", "ts": "2026-12-07T14:40:02.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/15", "ts": "2026-12-07T14:40:03.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/16", "ts": "2026-12-07T14:40:03.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/17", "ts": "2026-12-07T14:40:03.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/18", "ts": "2026-12-07T14:40:03.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/19", "ts": "2026-12-07T14:40:03.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/20", "ts": "2026-12-07T14:40:04.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/21", "ts": "2026-12-07T14:40:04.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/22", "ts": "2026-12-07T14:40:04.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/23", "ts": "2026-12-07T14:40:04.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/24", "ts": "2026-12-07T14:40:04.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/25", "ts": "2026-12-07T14:40:05.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/26", "ts": "2026-12-07T14:40:05.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/27", "ts": "2026-12-07T14:40:05.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/28", "ts": "2026-12-07T14:40:05.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/29", "ts": "2026-12-07T14:40:05.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/30", "ts": "2026-12-07T14:40:06.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/31", "ts": "2026-12-07T14:40:06.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/32", "ts": "2026-12-07T14:40:06.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/33", "ts": "2026-12-07T14:40:06.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/34", "ts": "2026-12-07T14:40:06.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/35", "ts": "2026-12-07T14:40:07.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/36", "ts": "2026-12-07T14:40:07.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/37", "ts": "2026-12-07T14:40:07.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/38", "ts": "2026-12-07T14:40:07.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/39", "ts": "2026-12-07T14:40:07.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/40", "ts": "2026-12-07T14:40:08.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/41", "ts": "2026-12-07T14:40:08.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/42", "ts": "2026-12-07T14:40:08.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/43", "ts": "2026-12-07T14:40:08.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/44", "ts": "2026-12-07T14:40:08.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/45", "ts": "2026-12-07T14:40:09.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/46", "ts": "2026-12-07T14:40:09.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/47", "ts": "2026-12-07T14:40:09.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/48", "ts": "2026-12-07T14:40:09.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/49", "ts": "2026-12-07T14:40:09.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/50", "ts": "2026-12-07T14:40:10.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/51", "ts": "2026-12-07T14:40:10.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/52", "ts": "2026-12-07T14:40:10.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/53", "ts": "2026-12-07T14:40:10.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/54", "ts": "2026-12-07T14:40:10.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/55", "ts": "2026-12-07T14:40:11.000Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/56", "ts": "2026-12-07T14:40:11.200Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/57", "ts": "2026-12-07T14:40:11.400Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/58", "ts": "2026-12-07T14:40:11.600Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "198.51.100.200", "status": 404, "target": "/probe/59", "ts": "2026-12-07T14:40:11.800Z", "ua": "Example-Contracted-Scanner/2.0 (authorized)"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:40:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:41:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:42:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:43:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:44:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member11", "src": "192.0.2.31", "ts": "2026-12-07T14:45:35.975Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:45:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member11", "records": 16, "session": "web-11", "src": "192.0.2.31", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:45:55.932Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member11", "records": 8, "session": "web-11", "src": "192.0.2.31", "status": 200, "target": "/login", "ts": "2026-12-07T14:46:21.753Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member11", "records": 15, "session": "web-11", "src": "192.0.2.31", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:46:42.037Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:46:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member11", "records": 16, "session": "web-11", "src": "192.0.2.31", "status": 200, "target": "/login", "ts": "2026-12-07T14:47:04.316Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member11", "records": 17, "session": "web-11", "src": "192.0.2.31", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:47:39.872Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:47:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member11", "records": 14, "session": "web-11", "src": "192.0.2.31", "status": 200, "target": "/login", "ts": "2026-12-07T14:48:16.011Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member07", "src": "192.0.2.27", "ts": "2026-12-07T14:48:21.882Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 6, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/login", "ts": "2026-12-07T14:48:52.518Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:48:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 0, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:49:15.153Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 8, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/help", "ts": "2026-12-07T14:49:54.779Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:49:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 19, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/login", "ts": "2026-12-07T14:50:15.779Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 11, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:50:54.214Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:50:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 2, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:51:32.594Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 15, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/login", "ts": "2026-12-07T14:51:44.530Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:51:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 15, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/login", "ts": "2026-12-07T14:51:55.612Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 0, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:52:22.078Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 11, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:52:43.339Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:52:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member07", "records": 3, "session": "web-07", "src": "192.0.2.27", "status": 200, "target": "/", "ts": "2026-12-07T14:53:16.126Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:53:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "auth", "outcome": "success", "principal": "member08", "src": "192.0.2.28", "ts": "2026-12-07T14:54:35.197Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:54:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member08", "records": 13, "session": "web-08", "src": "192.0.2.28", "status": 200, "target": "/login", "ts": "2026-12-07T14:54:56.406Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member08", "records": 2, "session": "web-08", "src": "192.0.2.28", "status": 200, "target": "/app/home", "ts": "2026-12-07T14:55:28.815Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:55:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member08", "records": 12, "session": "web-08", "src": "192.0.2.28", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:56:01.645Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member08", "records": 2, "session": "web-08", "src": "192.0.2.28", "status": 200, "target": "/app/settings", "ts": "2026-12-07T14:56:22.319Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member08", "records": 4, "session": "web-08", "src": "192.0.2.28", "status": 200, "target": "/login", "ts": "2026-12-07T14:56:52.411Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:56:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member08", "records": 14, "session": "web-08", "src": "192.0.2.28", "status": 200, "target": "/app/payees", "ts": "2026-12-07T14:56:57.403Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member08", "records": 19, "session": "web-08", "src": "192.0.2.28", "status": 200, "target": "/login", "ts": "2026-12-07T14:57:30.437Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:57:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "principal": "member08", "records": 11, "session": "web-08", "src": "192.0.2.28", "status": 200, "target": "/app/statements", "ts": "2026-12-07T14:58:04.192Z", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:58:55.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:00.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:05.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:10.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:15.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:20.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:25.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:30.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:35.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:40.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:45.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:50.000Z", "ua": "kube-probe/1.31"}
+{"kind": "http", "method": "GET", "src": "192.0.2.5", "status": 200, "target": "/healthz", "ts": "2026-12-07T14:59:55.000Z", "ua": "kube-probe/1.31"}

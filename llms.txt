@@ -1,0 +1,32 @@
+# machine-pace
+
+> Streaming log hunt for the machine-paced intrusion behaviours the FBI described in PSA I-120526-PSA (5 December 2026) on agentic attacks run with ARTEX and similar frameworks. Twenty finding codes in seven families: speed (MP-BURST, MP-API-FANOUT, MP-THINK-TIME), iteration (MP-FAIL-MUTATE, banded Levenshtein over failed request lines), parallelism (MP-DUP-SUBAGENT), automation (MP-SEQ-ACCOUNTS, MP-SEQ-LOOKUP, MP-RECORDS-HIGH, MP-STORAGE-PROBE, MP-CLOUD-DRYRUN, MP-MASS-NOTIFY), credential (MP-SPRAY, MP-FRESH-CRED, MP-IDP-CHANGE), fingerprint (MP-UA-ARTEX, MP-UA-FRIENDLY, MP-UA-DOMAIN, MP-UA-SWITCH) and infra (MP-LLM-EGRESS, MP-IOC-IP). Findings are joined into cases over addresses and principals; a case is machine-paced only when several families agree. Also maps evidence to the PSA's eight reporting headings and lists missing PSA recommendations. For bank, lender and fintech security, fraud and incident-response teams. Standard library only; reads files, makes no network calls. Engineering checklist, not legal advice.
+
+Tested on synthetic data only. Every finding code quotes the PSA sentence it comes from.
+
+Built and maintained by Art Akopian, CEO of [Banrox](https://banrox.com).
+
+## Docs
+
+- [README.md](https://github.com/BanroxArt/machine-pace/blob/main/README.md): Why, commands, how the rules and cases work, limits.
+- [docs/codes.md](https://github.com/BanroxArt/machine-pace/blob/main/docs/codes.md): Every code with its PSA sentence, rule and default threshold.
+- [docs/format.md](https://github.com/BanroxArt/machine-pace/blob/main/docs/format.md): JSONL fields, combined log support, jq mappings for CloudTrail and sign-in logs.
+- [docs/psa-excerpts.md](https://github.com/BanroxArt/machine-pace/blob/main/docs/psa-excerpts.md): Every sentence quoted from the PSA.
+- [docs/benchmarks.md](https://github.com/BanroxArt/machine-pace/blob/main/docs/benchmarks.md): Throughput.
+- [SKILL.md](https://github.com/BanroxArt/machine-pace/blob/main/SKILL.md): Agent skill for running a hunt with this package.
+
+## Source
+
+- [detect.py](https://github.com/BanroxArt/machine-pace/blob/main/src/machinepace/detect.py): Streaming detectors and thresholds.
+- [textdiff.py](https://github.com/BanroxArt/machine-pace/blob/main/src/machinepace/textdiff.py): Path templates, banded edit distance, change descriptions.
+- [cases.py](https://github.com/BanroxArt/machine-pace/blob/main/src/machinepace/cases.py): Case joining and verdicts.
+- [bundle.py](https://github.com/BanroxArt/machine-pace/blob/main/src/machinepace/bundle.py): Evidence under the PSA's reporting headings.
+- [posture.py](https://github.com/BanroxArt/machine-pace/blob/main/src/machinepace/posture.py): PSA recommendations checklist.
+- [model.py](https://github.com/BanroxArt/machine-pace/blob/main/src/machinepace/model.py): Event model, JSONL and combined-log readers.
+- [data/psa-i-120526-ips.json](https://github.com/BanroxArt/machine-pace/blob/main/src/machinepace/data/psa-i-120526-ips.json): The PSA's 102 historical addresses and caveat.
+
+## Optional
+
+- [CHANGELOG](https://github.com/BanroxArt/machine-pace/blob/main/CHANGELOG.md): Notable changes.
+- [SECURITY](https://github.com/BanroxArt/machine-pace/blob/main/SECURITY.md): How to report a vulnerability.
+- [CONTRIBUTING](https://github.com/BanroxArt/machine-pace/blob/main/CONTRIBUTING.md): How to propose a change.

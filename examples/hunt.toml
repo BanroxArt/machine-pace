@@ -1,0 +1,5 @@
+# Thresholds for the synthetic example. Tune against your own baseline.
+[hunt]
+own_domains = ["bank-portal.example.net"]
+allowed_scanner_srcs = ["198.51.100.200"]
+notify_targets = ["/api/v1/notify"]

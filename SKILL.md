@@ -1,6 +1,6 @@
 ---
 name: machine-pace
-description: Hunt exported web, API, sign-in, cloud audit and egress logs for the machine-paced intrusion behaviours in FBI PSA I-120526-PSA (agentic attacks with ARTEX and similar frameworks), group the findings into cases, build the evidence bundle under the PSA's reporting headings, and list PSA recommendations not yet in place. Use when someone asks whether an AI-driven or automated intrusion hit their portal or APIs, wants to check logs against the December 2026 FBI PSA, or needs to prepare a report to the FBI or IC3. Engineering checklist, not legal advice.
+description: Hunt exported web, API, sign-in, cloud audit and egress logs for the machine-paced intrusion behaviours in FBI PSA I-120526-PSA ("Super Intelligence (SI)"-enabled agentic attacks, ARTEX being one named framework), group the findings into cases, build the evidence bundle under the PSA's reporting headings, and list PSA recommendations not yet in place. Use when someone asks whether an AI-driven or automated intrusion hit their portal or APIs, wants to check logs against the December 2026 FBI PSA, or needs to prepare a report to the FBI or IC3. Engineering checklist, not legal advice.
 ---
 
 # machine-pace

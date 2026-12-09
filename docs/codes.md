@@ -36,11 +36,11 @@ Rule: One source sends at least `ua_switch_min` (3) distinct user agents and at 
 
 ## MP-BURST
 
-Request rate from one actor above what a person can produce. Family `speed`, severity `medium`.
+Request rate from one actor above the configured burst threshold. Family `speed`, severity `medium`.
 
 PSA: "Rapid burst of network traffic"
 
-Rule: At least `burst_count` (40) requests from one source within `burst_window_s` (10 s). A person clicking through a portal stays far below that; a health probe sends one request per interval.
+Rule: At least `burst_count` (40) requests from one source within `burst_window_s` (10 s). The numbers are the tool's defaults, not figures from the PSA. A health probe sends one request per interval and does not reach them; a load test or a script may.
 
 ## MP-API-FANOUT
 
@@ -52,11 +52,11 @@ Rule: At least `fanout_endpoints` (12) distinct method + path templates from one
 
 ## MP-THINK-TIME
 
-Failed requests answered by a new request faster than a person reads an error. Family `speed`, severity `high`.
+Failed requests answered by a changed request faster than the configured think time. Family `speed`, severity `high`.
 
 PSA: "Common characteristics identifying agentic SI behavior include higher speed decisions, rapid modifications of failed requests, and use of newly discovered credentials."
 
-Rule: For each failed request, the time until the same source sends a *different* request. When the median of the last `think_samples` (6) such gaps is under `think_median_s` (1 s), the code fires. Identical retries are ignored: client libraries retry the same bytes, often fast, and that is not a decision.
+Rule: For each failed request, the time until the same source sends a *different* request. When the median of the last `think_samples` (6) such gaps is under `think_median_s` (1 s), the code fires. The 1-second figure is this tool's default, not a PSA figure: the PSA says "rapid modifications of failed requests" and gives no time. Identical retries are ignored: client libraries retry the same bytes, often fast, and that is not a decision.
 
 ## MP-FAIL-MUTATE
 
@@ -76,9 +76,11 @@ Rule: Same principal (or source), method, target and body hash from two or more 
 
 ## MP-SEQ-ACCOUNTS
 
-Accounts created within seconds with names that differ only by a running number. Family `automation`, severity `high`.
+Accounts created within seconds whose names share a stem and a running number. Family `automation`, severity `high`.
 
 PSA: "Quick (within seconds) creation of account names"
+
+The PSA lists this under "ARTEX fingerprints", and lists "Related naming patterns, which may also include sequential numerical markers across multiple names" as a separate item, under file names. This code is the tool's rule that requires both together (accounts created within seconds, with names that differ by a running number); neither item alone fires it, and the 3-in-60-seconds thresholds are the tool's defaults, not PSA figures.
 
 Rule: At least `seq_accounts_min` (3) `account_create` events within `seq_accounts_window_s` (60 s) whose names share a stem and end in numbers forming an arithmetic progression with step 1 to 10 (`svc-sync-01`, `-02`, `-03`).
 
@@ -100,15 +102,15 @@ Rule: Sum of `records` for one session (or principal, or source) over `records_w
 
 ## MP-STORAGE-PROBE
 
-Object written and deleted within a second. Family `automation`, severity `medium`.
+Object written and deleted within the configured window (default 1 second). Family `automation`, severity `medium`.
 
 PSA: "test object write/delete operations in cloud storage with sub-second timing"
 
-Rule: A storage `put` and a `delete` of the same object by the same principal (or source) within `storage_probe_s` (1 s).
+Rule: A storage `put` and a `delete` of the same object by the same principal (or source) within `storage_probe_s` (1 s). Of the PSA's cloud items, only this write/delete test has sub-second timing in the PSA.
 
 ## MP-CLOUD-DRYRUN
 
-Deployment dry-runs across several resource types. Family `automation`, severity `high`.
+Deployment dry-runs across several resource types (the PSA gives no timing for these). Family `automation`, severity `high`.
 
 PSA: "cloud resource deployment validation dry-runs across multiple resource types"
 
@@ -124,7 +126,7 @@ Rule: Only when `notify_targets` is set: recipients (`records`, at least 1 per c
 
 ## MP-SPRAY
 
-One source failing sign-in against many accounts, then succeeding. Family `credential`, severity `high`.
+One source failing sign-in against many accounts, then succeeding (password spraying and credential validation). Family `credential`, severity `high`.
 
 PSA: "Conduct password-spraying and credential-validation operations using proxy infrastructure"
 
@@ -132,9 +134,11 @@ Rule: One source fails sign-in for at least `spray_min_accounts` (8) distinct pr
 
 ## MP-FRESH-CRED
 
-Credential used right after it was validated, from new infrastructure or across many APIs. Family `credential`, severity `high`.
+Credential used soon after this source validated it, from new infrastructure or across many APIs. Family `credential`, severity `high`.
 
 PSA: "Common characteristics identifying agentic SI behavior include higher speed decisions, rapid modifications of failed requests, and use of newly discovered credentials."
+
+The PSA's phrase is "use of newly discovered credentials". Password-spraying and credential-validation operations are a separate item in the PSA; this code is the tool's reading of how the two look in a log, and its windows and counts are the tool's defaults.
 
 Rule: Within `fresh_window_s` (10 min) of a principal being validated by `MP-SPRAY`: any use from a different source, or at least `fresh_min_endpoints` (8) distinct endpoints reached.
 
@@ -160,7 +164,7 @@ Source address is on the PSA's historical IP list; corroborate before acting. Fa
 
 PSA: "The FBI recommends organizations investigate or vet IOCs prior to taking action, such as blocking IP addresses."
 
-Rule: Source address on the PSA's list (102 addresses, bundled). Evidence says whether the event falls inside the activity window the PSA gives (October 2026 onward). It never makes a case machine-paced by itself; see the case rules.
+Rule: Source address on the PSA's list (102 distinct addresses on the page as we counted them, bundled; the FBI gives no count). Evidence says whether the event falls inside the activity window the PSA gives (October 2026 onward). It never makes a case machine-paced by itself; see the case rules.
 
 ## Cases
 

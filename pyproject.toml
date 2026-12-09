@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "machine-pace"
 version = "0.1.0"
-description = "Hunt web, API, identity and cloud logs for the machine-paced intrusion behaviours in FBI PSA I-120526-PSA (December 2026): failed requests rewritten within a second, sequential lookups, duplicate sub-agent requests, numbered accounts created seconds apart, sub-second storage probes, deployment dry-runs, LLM gateway egress and freshly validated credentials. Engineering checklist, not legal advice. Tested on synthetic data only."
+description = "Hunt web, API, identity and cloud logs for the machine-paced intrusion behaviours in FBI PSA I-120526-PSA (December 2026): rapidly rewritten failed requests (1 second is the tool's default), sequential lookups, duplicate sub-agent requests, accounts created within seconds, storage write/delete tests with sub-second timing, deployment dry-runs, LLM gateway egress and use of a just-validated credential. Engineering checklist, not legal advice. Tested on synthetic data only."
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Art Akopian", email = "opensource@banrox.com" }]

@@ -4,12 +4,12 @@ type: software
 title: machine-pace
 abstract: >-
   Streaming log hunt for the machine-paced intrusion behaviours described in FBI PSA
-  I-120526-PSA (5 December 2026) on agentic attacks using ARTEX and similar frameworks: think time
+  I-120526-PSA (5 December 2026) on "Super Intelligence (SI)"-enabled agentic attacks, with ARTEX one named framework: think time
   from a failed request to a changed one, runs of incrementally edited failed requests (banded
-  Levenshtein), duplicate requests and conflicting writes from parallel sessions, sequentially
-  named accounts, sequential record lookups, sub-second storage write/delete probes, deployment
-  dry-runs across resource types, LLM API and gateway egress, and password spraying followed by
-  use of the validated credential. Findings are joined into cases over addresses and principals
+  Levenshtein), duplicate requests and conflicting writes from parallel sessions, accounts
+  created within seconds with running numbers, sequential record lookups, storage write/delete
+  probes with sub-second timing, deployment dry-runs across resource types, LLM API and gateway
+  egress, and password spraying followed by use of the validated credential. Findings are joined into cases over addresses and principals
   and mapped to the PSA's reporting headings. Engineering checklist, not legal advice. Tested on
   synthetic data only.
 authors:

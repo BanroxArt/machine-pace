@@ -54,3 +54,22 @@ def test_attribution_and_disclaimer() -> None:
         assert "Built and maintained by Art Akopian, CEO of [Banrox](https://banrox.com)." in text
         assert "Engineering checklist, not legal advice." in text
     assert "not legal advice" in (ROOT / "SKILL.md").read_text("utf-8")
+
+
+def test_wording_follows_the_psa() -> None:
+    readme = _fold((ROOT / "README.md").read_text("utf-8"))
+    codes_md = _fold((ROOT / "docs" / "codes.md").read_text("utf-8"))
+    # The case rule is stated exactly.
+    assert (
+        "at least three families agree, or when two families agree and one of them is fingerprint" in readme
+    )
+    # The 102 is our count, the 1-second window is the tool's default, and banks are not named by the PSA.
+    assert "the FBI gives no count" in readme
+    assert "the tool's own default" in readme or "the tool's default" in readme
+    assert "does not name banks or lenders" in readme
+    assert "every bank and lender" not in readme
+    # Accounts within seconds and sequential numbering are two PSA items; credentials use the PSA's term.
+    assert "sequential numerical markers across multiple names" in codes_md
+    assert "newly discovered credentials" in readme
+    # Sub-second timing belongs to the storage test only.
+    assert "no timing" in codes_md and "only this write/delete test has sub-second timing" in codes_md

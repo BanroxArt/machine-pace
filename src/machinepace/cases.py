@@ -7,8 +7,8 @@ graph whose nodes are addresses and principals and whose edges are findings
 that saw both.
 
 A case is called ``machine-paced`` only when at least three evidence
-families agree, or two families of which one is a direct fingerprint or the
-iteration pattern. Every single rule has an innocent explanation; agreement
+families agree, or two families when one of them is fingerprint or
+iteration. Every single rule has an innocent explanation; agreement
 across families mostly does not.
 """
 

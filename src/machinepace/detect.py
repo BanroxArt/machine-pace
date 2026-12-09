@@ -76,7 +76,7 @@ MAX_LINES = 50
 
 @dataclass(frozen=True, slots=True)
 class HuntConfig:
-    """Thresholds. Defaults are set well above human pace; tune them on your own baseline."""
+    """Thresholds. Every default is the tool's own, not a PSA figure; tune them on your own baseline."""
 
     burst_window_s: float = 10.0
     burst_count: int = 40

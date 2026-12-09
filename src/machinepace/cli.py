@@ -100,7 +100,9 @@ def cmd_codes(_: argparse.Namespace) -> int:
 
 def cmd_iocs(_: argparse.Namespace) -> int:
     lst = load_iocs()
-    print(f"{len(lst.addresses)} addresses from {lst.source}, {lst.url}")
+    n = len(lst.addresses)
+    print(f"{n} addresses (our count of the IPs on the page; the PSA gives no count)")
+    print(f"from {lst.source}, {lst.url}")
     print(lst.caveat)
     return 0
 

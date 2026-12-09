@@ -27,6 +27,11 @@ def test_two_families_with_iteration() -> None:
     assert c.verdict == "machine-paced"
 
 
+def test_two_families_with_fingerprint() -> None:
+    (c,) = build_cases([f("MP-BURST", "192.0.2.1"), f("MP-UA-ARTEX", "192.0.2.1")])
+    assert c.verdict == "machine-paced" and c.families == {"speed", "fingerprint"}
+
+
 def test_two_weak_families_is_not_enough() -> None:
     (c,) = build_cases([f("MP-BURST", "192.0.2.1"), f("MP-RECORDS-HIGH", "192.0.2.1")])
     assert c.verdict == "low"

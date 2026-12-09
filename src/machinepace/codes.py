@@ -1,9 +1,10 @@
 """Finding codes, each tied to the sentence in the FBI PSA it comes from.
 
 ``family`` groups codes by the kind of evidence. A case is called
-machine-paced only when several families agree, because any single behaviour
-here has a benign explanation (a load test bursts, a migration creates
-numbered accounts, a CI job writes and deletes a probe object).
+machine-paced only when at least three families agree, or two when one of them
+is fingerprint or iteration, because any single behaviour here can have a benign
+explanation (a load test bursts, a migration creates numbered accounts, a CI job
+writes and deletes a probe object).
 """
 
 from __future__ import annotations
@@ -62,7 +63,7 @@ _ALL = (
         "MP-BURST",
         "speed",
         "medium",
-        "Request rate from one actor above what a person can produce",
+        "Request rate from one actor above the configured burst threshold",
         "Rapid burst of network traffic",
     ),
     Code(
@@ -76,7 +77,7 @@ _ALL = (
         "MP-THINK-TIME",
         "speed",
         "high",
-        "Failed requests answered by a new request faster than a person reads an error",
+        "Failed requests answered by a changed request faster than the configured think time (default 1 s)",
         "Common characteristics identifying agentic SI behavior include higher speed decisions, "
         "rapid modifications of failed requests, and use of newly discovered credentials.",
     ),
@@ -98,7 +99,7 @@ _ALL = (
         "MP-SEQ-ACCOUNTS",
         "automation",
         "high",
-        "Accounts created within seconds with names that differ only by a running number",
+        "Accounts created within seconds whose names share a stem and a running number (two PSA items)",
         "Quick (within seconds) creation of account names",
     ),
     Code(
@@ -119,14 +120,14 @@ _ALL = (
         "MP-STORAGE-PROBE",
         "automation",
         "medium",
-        "Object written and deleted within a second",
+        "Object written and deleted within the configured window (default 1 s; sub-second in the PSA)",
         "test object write/delete operations in cloud storage with sub-second timing",
     ),
     Code(
         "MP-CLOUD-DRYRUN",
         "automation",
         "high",
-        "Deployment dry-runs across several resource types",
+        "Deployment dry-runs across several resource types (the PSA gives no timing for these)",
         "cloud resource deployment validation dry-runs across multiple resource types",
     ),
     Code(
@@ -140,14 +141,14 @@ _ALL = (
         "MP-SPRAY",
         "credential",
         "high",
-        "One source failing sign-in against many accounts, then succeeding",
+        "One source failing sign-in against many accounts, then succeeding (spraying, validation)",
         "Conduct password-spraying and credential-validation operations using proxy infrastructure",
     ),
     Code(
         "MP-FRESH-CRED",
         "credential",
         "high",
-        "Credential used right after it was validated, from new infrastructure or across many APIs",
+        "Credential used soon after this source validated it, from new infrastructure or many APIs",
         "Common characteristics identifying agentic SI behavior include higher speed decisions, "
         "rapid modifications of failed requests, and use of newly discovered credentials.",
     ),

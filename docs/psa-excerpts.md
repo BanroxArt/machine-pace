@@ -15,7 +15,7 @@ Every sentence this package quotes from the FBI's public service announcement "C
 - `MP-THINK-TIME`: "Common characteristics identifying agentic SI behavior include higher speed decisions, rapid modifications of failed requests, and use of newly discovered credentials."
 - `MP-FAIL-MUTATE`: "high volumes of failed attempts with iterative, incremental changes"
 - `MP-DUP-SUBAGENT`: "evidence of multiple sub-agents overwriting each other or generating duplicate requests"
-- `MP-SEQ-ACCOUNTS`: "Quick (within seconds) creation of account names"
+- `MP-SEQ-ACCOUNTS`: "Quick (within seconds) creation of account names" (listed under ARTEX fingerprints; the separate item "Related naming patterns, which may also include sequential numerical markers across multiple names" is under file names)
 - `MP-SEQ-LOOKUP`: "Alert on sequential lookups and unusually high numbers of records accessed per session."
 - `MP-RECORDS-HIGH`: "Alert on sequential lookups and unusually high numbers of records accessed per session."
 - `MP-STORAGE-PROBE`: "test object write/delete operations in cloud storage with sub-second timing"
